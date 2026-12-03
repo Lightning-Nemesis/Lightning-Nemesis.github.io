@@ -6,9 +6,9 @@ test('routes project names and generic questions to the right answer', async () 
   expect((await askTwin('Tell me about Grocery Agent', [], { rng })).text).toMatch(/Grocery Agent/);
   expect((await askTwin('Tell me about the fraud detection system', [], { rng })).text).toMatch(/Fraud Detection System/);
   expect((await askTwin('What is the STaR project?', [], { rng })).text).toMatch(/LLaMA 3B/);
-  expect((await askTwin('What was your last job?', [], { rng })).text).toMatch(/CIPS-AI lab.*Wells Fargo.*Bajaj Finance/s);
-  expect((await askTwin('What are you working on now?', [], { rng })).text).toMatch(/land-dispute judgments.*no results to share yet/s);
-  expect((await askTwin('Tell me about the legal AI research', [], { rng })).text).toMatch(/I'm a Generative AI Research Volunteer.*I'm researching how LLMs.*I'm also prototyping/s);
+  expect((await askTwin('What was your last job?', [], { rng })).text).toMatch(/CIPS AI Lab.*Wells Fargo.*Bajaj Finance/s);
+  expect((await askTwin('What are you working on now?', [], { rng })).text).toMatch(/land and property dispute judgments.*78% accuracy/s);
+  expect((await askTwin('Tell me about the legal AI research', [], { rng })).text).toMatch(/I'm an AI Researcher.*I developed LLM-based legal AI workflows.*I also co-developed/s);
 });
 
 test('answers come as short chat bubbles in first person', () => {
@@ -63,7 +63,7 @@ test('admits being an AI and does not invent unknown facts', () => {
 });
 
 test('probing questions get a direct, safe answer', () => {
-  expect(respond('What results did your legal AI research get?', [], rng).text).toMatch(/no results to share yet/);
+  expect(respond('What results did your legal AI research get?', [], rng).text).toMatch(/78% accuracy against actual court judgments/);
   expect(respond('Why did you leave Bajaj Finance?', [], rng).text).toMatch(/master's in computer science at ASU/);
   expect(respond('Why did you leave Wells Fargo?', [], rng).text).toMatch(/summer internship/);
   expect(respond('Where exactly do you live?', [], rng).text).toMatch(/Tempe, AZ/);

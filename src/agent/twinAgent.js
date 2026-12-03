@@ -276,8 +276,8 @@ const INTENTS = [
     say: ({ ctx }) => {
       ctx.company = experience[0].company;
       return [
-        "It's early, so there are no results to share yet.",
-        "Right now I'm building the pipeline and benchmarking open-weight models.",
+        'The legal rulebook I co-developed reached 78% accuracy against actual court judgments.',
+        'Its conclusions trace back to the source text, and we validate them with a Prolog logic engine.',
       ];
     },
   },
@@ -311,7 +311,7 @@ const INTENTS = [
       ctx.company = wf.company;
       if (times) return ['Same places as before!', `${listing(companies)}. Pick one and I'll go deeper.`];
       return [
-        "Right now I'm a volunteer researcher at ASU's CIPS-AI lab, working on legal AI.",
+        "Right now I'm an AI researcher at ASU's CIPS AI Lab, working on legal AI.",
         `Before that I was a Gen AI intern at ${wf.company} (${fmtPeriod(wf.period)}), building an assistant that lets bankers query customer data in plain English.`,
         'And before grad school I spent two and a half years at Bajaj Finance as a data scientist. My churn model on their 40M+ user app lifted retention by 3.8%.',
         'Want details on any of them?',
@@ -326,8 +326,8 @@ const INTENTS = [
     say: ({ ctx }) => {
       ctx.company = experience[0].company;
       return [
-        "I'm a volunteer researcher at ASU's CIPS-AI lab, working on legal AI.",
-        'We are building a pipeline that uses LLMs to turn the reasoning in Supreme Court of India land-dispute judgments into structured, verifiable representations. It is early, so there are no results to share yet.',
+        "I'm an AI researcher at ASU's CIPS AI Lab, working on legal AI.",
+        'We build LLM workflows that turn Indian land and property dispute judgments into structured entities and relationships, so judgment predictions are explainable. Our legal rulebook reached 78% accuracy against actual court judgments.',
         "Alongside that I'm looking for full-time data scientist, ML engineer or GenAI roles, and I'm open to relocating.",
       ];
     },

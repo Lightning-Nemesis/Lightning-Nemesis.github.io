@@ -12,9 +12,9 @@ export const person = {
 };
 
 export const currently = [
-  "Researching legal AI at ASU's CIPS-AI lab (volunteer, since May 2026)",
+  "AI Researcher at ASU's CIPS AI Lab, working on legal AI (since Jun 2026)",
   'M.S. CS @ Arizona State University, graduated May 2026 (GPA 4.0)',
-  '2.5+ years of ML and GenAI for a fintech app with 40M+ users',
+  '3+ years building ML and GenAI for financial platforms serving 40M+ users',
   'Looking for full-time data science, ML and GenAI roles',
 ];
 
@@ -39,27 +39,25 @@ export const education = [
 // lines on the About page, where the numbers are set in the accent colour.
 export const experience = [
   {
-    company: 'Arizona State University',
-    role: 'Generative AI Research Volunteer, CIPS-AI Lab (Legal AI)',
-    period: 'May 2026 – Present',
-    years: '2026–present',
+    company: 'CIPS AI Lab, Arizona State University',
+    role: 'AI Researcher',
+    period: 'Jun 2026 – Present',
     bullets: [
-      'Researching how LLMs can turn the reasoning in court judgments into structured, verifiable representations, starting with a pipeline for Supreme Court of India land-dispute cases.',
-      'Prototyping and evaluating approaches that combine LLMs with symbolic reasoning, including experimental multi-stage workflows with human review.',
-      'Benchmarking open-weight models to find failure points and inform more scalable designs.',
+      'Developed LLM-based legal AI workflows for 7,000 Indian land and property dispute cases, cleaning raw judgments and extracting entities and relationships with an ontology to support explainable, evidence-grounded judgment prediction.',
+      'Co-developed a legal rulebook that achieved 78% accuracy against actual court judgments, with conclusions traceable to source text and validated using a Prolog logic engine.',
+      'Clustered 20,000 legal issues into 1,500+ groups using BGE-M3 embeddings and Louvain community detection to derive generalized legal rules; benchmarked LLMs using LLM-as-a-judge to identify hallucinations and poor outputs.',
     ],
     highlights: [
-      'Researching how LLMs can turn the reasoning in court judgments into structured, verifiable representations',
-      'Prototyping an LLM + symbolic reasoning pipeline on Supreme Court of India land-dispute cases',
-      'Benchmarking open-weight models to find failure points and inform more scalable designs',
+      '78% accuracy against actual court judgments from a legal rulebook validated with a Prolog logic engine',
+      '7,000 Indian land and property dispute cases processed with LLM workflows for explainable judgment prediction',
+      '20,000 legal issues clustered into 1,500+ groups to derive generalized legal rules',
     ],
-    tags: ['Python', 'LLM APIs', 'JSON Schema', 'Logic programming'],
+    tags: ['LLMs', 'BGE-M3', 'Louvain', 'Prolog', 'LLM-as-a-judge'],
   },
   {
     company: 'Wells Fargo',
     role: 'Gen AI Intern, Quantitative Analytics Program',
     period: 'Jun 2025 – Aug 2025',
-    years: '2025',
     bullets: [
       'Built a GenAI question-answering system with a Streamlit interface that lets bankers query customer data in natural language instead of looking it up by hand across internal systems; piloted across 6 locations, it cut average lookup time by 40%.',
       'Designed a hybrid RAG pipeline (BM25 + FAISS) to replace long-context prompting, cutting retrieval latency by 85% through targeted chunk retrieval and smaller-model inference.',
@@ -76,7 +74,6 @@ export const experience = [
     company: 'Bajaj Finance Limited',
     role: 'Data Scientist',
     period: 'Jul 2022 – Jul 2024',
-    years: '2022–2024',
     bullets: [
       'Led development and deployment of a churn prediction model on the Bajaj Finserv app (40M+ users), using SHAP-based explainability to drive retention strategies that increased customer retention by 3.8%.',
       'Built a notification recommendation engine combining time-series clickstream data with a business rules engine, increasing CTR by 25% and eliminating manual campaign execution across 40 business teams.',
@@ -97,7 +94,6 @@ export const experience = [
     company: 'Bajaj Finance Limited',
     role: 'Data Science Intern',
     period: 'Jan 2022 – Jul 2022',
-    years: '2022',
     bullets: [
       'Built automated forecasting pipelines in Pandas and PySpark for app metrics (MAU, DAU, traffic and net users), cutting monthly reporting from 5–6 days in Excel to 1 day.',
       'Segmented 2M fresh monthly downloads into 16 behavioral cohorts with a decision tree on notification engagement, then worked with the product team to turn the findings into governance rules across notification types and business teams.',
@@ -112,7 +108,7 @@ export const experience = [
 
 // `category` drives the filter chips on the projects page.
 // `thumb`: an image file name in public/projects/ (16:10 works best). `links`: the first one is the main link.
-// `featured` projects are the three on the resume: they show on the About and Resume pages.
+// `featured` projects show on the About and Resume pages.
 export const projects = [
   {
     id: 'grocery-agent',

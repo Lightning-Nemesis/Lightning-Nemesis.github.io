@@ -7,7 +7,7 @@ import { person } from '../../src/data/profile.js';
 
 // What is going on right now. Small talk ("how's your day?") is answered from this.
 export const NOW = [
-  "Since May 2026 I've been a volunteer researcher at ASU's CIPS-AI lab (Cognitive Information Processing Systems), working on legal AI: a pipeline that uses LLMs to turn the reasoning in Supreme Court of India land-dispute judgments into structured, verifiable representations. It is ongoing and there are no results to share yet.",
+  "Since June 2026 I've been an AI researcher at ASU's CIPS AI Lab (Cognitive Information Processing Systems), working on legal AI: LLM workflows that turn Indian land and property dispute judgments into structured entities and relationships, for judgment prediction that is explainable and grounded in evidence. The work is ongoing; so far, a legal rulebook I co-developed reaches 78% accuracy against actual court judgments.",
   'I finished my M.S. in Computer Science at Arizona State University in May 2026, with a 4.0 GPA.',
   "I'm looking for full-time Data Scientist, ML Engineer or GenAI roles, and I'm open to relocating.",
 ];

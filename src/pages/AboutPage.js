@@ -24,7 +24,7 @@ export default function AboutPage() {
               <div className="pb-item" key={e.school}>
                 <div className="pb-hd">
                   <span className="t">{e.school}</span>
-                  <span className="y">{e.period.replace(/[A-Za-z]{3} /g, '').replace(' – ', '–')}</span>
+                  <span className="y">{e.period}</span>
                 </div>
                 <p>
                   {e.degree} · {e.detail}
@@ -41,7 +41,7 @@ export default function AboutPage() {
               <div className="pb-item" key={`${x.company} ${x.role}`}>
                 <div className="pb-hd">
                   <span className="t">{x.company}</span>
-                  <span className="y">{x.years}</span>
+                  <span className="y">{x.period}</span>
                 </div>
                 <p className="role">{x.role}</p>
                 <ul>
