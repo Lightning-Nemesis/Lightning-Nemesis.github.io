@@ -1,5 +1,5 @@
 // Single source of truth for the site AND the digital twin's knowledge.
-// Work and education come from public/resume.pdf.
+// Work and education come from public/Amrit_Mahajan_Resume.pdf.
 // Edit here and every page updates.
 
 export const person = {

@@ -1,8 +1,8 @@
 import { education, experience, person, projects, skills } from '../data/profile';
 
-// public/resume.pdf is the one-page resume; resume-preview.jpg is its first page rendered at 1400px wide
+// public/Amrit_Mahajan_Resume.pdf is the one-page resume; resume-preview.jpg is its first page rendered at 1400px wide
 // (regenerate it whenever the PDF changes). The text version below the preview comes from profile.js.
-const PDF = `${process.env.PUBLIC_URL}/resume.pdf`;
+const PDF = `${process.env.PUBLIC_URL}/Amrit_Mahajan_Resume.pdf`;
 const PREVIEW = `${process.env.PUBLIC_URL}/resume-preview.jpg`;
 
 export default function ResumePage() {
